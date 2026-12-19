@@ -1,0 +1,27 @@
+/* Trinity's website: plain, dark, like the app. */
+:root { --bg: #111; --card: #1a1a1a; --line: #2a2a2a; --text: #ececec; --dim: #9a9a9a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+a { color: var(--text); text-underline-offset: 3px; }
+.wrap { width: min(880px, 90vw); margin: 0 auto; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+header .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none; }
+header .brand img { width: 24px; height: 22px; }
+header nav { display: flex; gap: 22px; font-size: 14px; } header nav a { color: var(--dim); text-decoration: none; } header nav a:hover { color: var(--text); }
+.hero { padding: 72px 0 56px; }
+.hero img { width: 64px; height: 59px; margin-bottom: 22px; }
+h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 14px; font-weight: 650; letter-spacing: -.5px; }
+.lead { font-size: 18px; color: var(--dim); max-width: 600px; margin: 0 0 26px; }
+.button { display: inline-block; padding: 11px 20px; border-radius: 10px; background: #f2f2f2; color: #111; font-weight: 600; text-decoration: none; }
+.button.plain { background: none; color: var(--text); border: 1px solid var(--line); margin-left: 8px; }
+section { padding: 44px 0; border-top: 1px solid var(--line); }
+h2 { font-size: 22px; margin: 0 0 18px; font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card b { display: block; margin-bottom: 6px; } .card p { margin: 0; color: var(--dim); font-size: 14.5px; }
+.price { font-size: 28px; font-weight: 650; margin: 4px 0 2px; }
+.note { color: var(--dim); font-size: 14px; margin-top: 14px; }
+.doc h1 { font-size: 32px; margin-top: 40px; } .doc h2 { font-size: 19px; margin: 30px 0 8px; } .doc p, .doc li { color: #cfcfcf; }
+footer { padding: 30px 0 50px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; display: flex; gap: 20px; flex-wrap: wrap; }
+footer a { color: var(--dim); }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } header nav { gap: 14px; } }
